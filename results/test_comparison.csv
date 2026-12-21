@@ -1,4 +1,0 @@
-model,Precision,Recall,mAP@0.5,mAP@0.5:0.95,Params (M),GFLOPs,ms/img (val pipeline),"ms/img (predict, bs=1)",GPU
-A scratch (yolo26s.yaml),0.9212,0.864,0.9022,0.6527,9.95,22.75,8.59,45.7,Tesla T4
-B COCO (yolo26s.pt),0.9217,0.8772,0.9131,0.6803,9.95,22.75,8.13,41.5,Tesla T4
-C DINOv3-distilled,0.9189,0.8729,0.9025,0.6541,9.95,22.75,8.04,41.35,Tesla T4
