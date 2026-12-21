@@ -1,0 +1,4 @@
+class,AP50_coco,AP50_dinov3,AP50_scratch,AP50-95_coco,AP50-95_dinov3,AP50-95_scratch
+BikeWithRider,0.9497,0.9517,0.955,0.821,0.8062,0.8105
+Helmet,0.8905,0.8771,0.8723,0.6367,0.6103,0.6022
+NoHelmet,0.899,0.8787,0.8794,0.5832,0.5458,0.5454
