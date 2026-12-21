@@ -52,11 +52,11 @@ frames so each bike keeps one ID over time.
 
 The three notebooks are **sequential stages of one pipeline**, not three competing approaches:
 
-| Notebook | Stage | What it produces |
-|---|---|---|
-| [`01_dinov3_yolo26_detection.ipynb`](notebooks/01_dinov3_yolo26_detection.ipynb) | Detection | DINOv3-to-YOLO26s distillation, three fine-tuned detectors (scratch, COCO, DINOv3), test-split metrics, detector selection |
-| [`02_six_tracker_comparison.ipynb`](notebooks/02_six_tracker_comparison.ipynb) | Tracking | The six Ultralytics trackers run on one evaluation clip with two detectors, MOT-format outputs, annotated videos, CVAT pre-annotation |
-| [`03_trackeval_analysis.ipynb`](notebooks/03_trackeval_analysis.ipynb) | Evaluation | TrackEval metrics, ranking, accuracy-vs-speed plot, failure cases, detector-to-tracker link, one sensitivity study |
+| Stage | What it produces |
+|---|---|
+| Detection | DINOv3-to-YOLO26s distillation, three fine-tuned detectors (scratch, COCO, DINOv3), test-split metrics, detector selection |
+| Tracking | The six Ultralytics trackers run on one evaluation clip with two detectors, MOT-format outputs, annotated videos, CVAT pre-annotation |
+| Evaluation | TrackEval metrics, ranking, accuracy-vs-speed plot, failure cases, detector-to-tracker link, one sensitivity study |
 
 The comparisons live **inside** the notebooks: three detector initialisations in notebook 01, six trackers times two detectors in notebooks 02 and 03.
 
