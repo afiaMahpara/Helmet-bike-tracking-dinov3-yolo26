@@ -1,7 +1,0 @@
-tracker,TP,FP,FN,precision,recall,pred_boxes_per_frame,gt_boxes_per_frame
-BoT-SORT,884,1647,268,34.9,76.7,3.38,1.54
-ByteTrack,870,1637,282,34.7,75.5,3.35,1.54
-OC-SORT,878,1662,274,34.6,76.2,3.4,1.54
-Deep OC-SORT,869,1587,283,35.4,75.4,3.28,1.54
-FastTracker,874,1642,278,34.7,75.9,3.36,1.54
-TrackTrack,806,983,346,45.1,70.0,2.39,1.54
