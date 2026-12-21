@@ -1,0 +1,15 @@
+ultralytics==8.4.226
+lightly-train[ultralytics]==0.18.0
+torch==2.11.0
+numpy==2.1.3
+opencv-python>=4.14,<5
+lap==0.5.14
+pandas
+matplotlib
+scipy
+pyyaml
+pillow
+tqdm
+packaging
+ipython
+ipykernel
